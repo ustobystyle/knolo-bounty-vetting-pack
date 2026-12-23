@@ -1,0 +1,112 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "fe082014d6c7da7504805d8e9c3ddea3c3a9faa4c0b6f2f602296477e7f139b7",
+    "stateRoot": "sha256-f9ddce4ea06ce03a525839df9ebf7cab83900a424831e19de259a5a708161538"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_4ddfaf941392414e981c1ae0",
+    "createdAt": "2026-12-23T23:05:09.287Z",
+    "imageId": "skills",
+    "byteSha256": "fe082014d6c7da7504805d8e9c3ddea3c3a9faa4c0b6f2f602296477e7f139b7",
+    "stateRoot": "sha256-f9ddce4ea06ce03a525839df9ebf7cab83900a424831e19de259a5a708161538",
+    "query": "bounty vetting deadline eligibility payout",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 74,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-f9ddce4ea06ce03a525839df9ebf7cab83900a424831e19de259a5a708161538",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "bounty",
+              "phrase": false
+            },
+            {
+              "text": "vetting",
+              "phrase": false
+            },
+            {
+              "text": "deadline",
+              "phrase": false
+            },
+            {
+              "text": "eligibility",
+              "phrase": false
+            },
+            {
+              "text": "payout",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-b69d308be69f81dcddde100521e390ebe14b542b546175f178f1c8a4ac4276e2",
+      "hits": [
+        {
+          "objectId": "sha256-2284a5c82d5fe525842edfd3e037c753cd776a3e531440f69301e05eb9e93463",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-6734961d4694ac4d74def62ee5b6c6de0f278c2c354535c351f8048c7c3c2468"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-f9ddce4ea06ce03a525839df9ebf7cab83900a424831e19de259a5a708161538",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-b69d308be69f81dcddde100521e390ebe14b542b546175f178f1c8a4ac4276e2",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-2284a5c82d5fe525842edfd3e037c753cd776a3e531440f69301e05eb9e93463",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-cb49f75ea2c6915b4f97d0a6b823b54624c028150533df3b9281adc2c4e6a350"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-2284a5c82d5fe525842edfd3e037c753cd776a3e531440f69301e05eb9e93463",
+        "start": 0,
+        "end": 852
+      }
+    ]
+  }
+}
